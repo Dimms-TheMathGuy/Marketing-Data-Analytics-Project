@@ -1,0 +1,205 @@
+{
+ "trends_yearly": [
+  {
+   "year": 2019,
+   "sepatu lari": 7.1,
+   "sepatu running": 12.0,
+   "sneakers": 84.8,
+   "sepatu kerja": 10.9,
+   "sepatu olahraga": 18.5,
+   "running (lari + running)": 19.1
+  },
+  {
+   "year": 2020,
+   "sepatu lari": 6.8,
+   "sepatu running": 8.8,
+   "sneakers": 60.8,
+   "sepatu kerja": 10.2,
+   "sepatu olahraga": 15.0,
+   "running (lari + running)": 15.7
+  },
+  {
+   "year": 2021,
+   "sepatu lari": 6.6,
+   "sepatu running": 7.5,
+   "sneakers": 56.1,
+   "sepatu kerja": 10.5,
+   "sepatu olahraga": 12.3,
+   "running (lari + running)": 14.1
+  },
+  {
+   "year": 2022,
+   "sepatu lari": 7.2,
+   "sepatu running": 8.9,
+   "sneakers": 59.6,
+   "sepatu kerja": 11.1,
+   "sepatu olahraga": 13.8,
+   "running (lari + running)": 16.1
+  },
+  {
+   "year": 2023,
+   "sepatu lari": 11.2,
+   "sepatu running": 13.0,
+   "sneakers": 46.1,
+   "sepatu kerja": 8.7,
+   "sepatu olahraga": 12.8,
+   "running (lari + running)": 24.2
+  },
+  {
+   "year": 2024,
+   "sepatu lari": 13.8,
+   "sepatu running": 17.3,
+   "sneakers": 35.3,
+   "sepatu kerja": 6.8,
+   "sepatu olahraga": 10.0,
+   "running (lari + running)": 31.2
+  },
+  {
+   "year": 2025,
+   "sepatu lari": 18.2,
+   "sepatu running": 22.4,
+   "sneakers": 32.1,
+   "sepatu kerja": 6.8,
+   "sepatu olahraga": 9.8,
+   "running (lari + running)": 40.7
+  },
+  {
+   "year": 2026,
+   "sepatu lari": 20.5,
+   "sepatu running": 19.5,
+   "sneakers": 39.9,
+   "sepatu kerja": 7.9,
+   "sepatu olahraga": 10.1,
+   "running (lari + running)": 40.0
+  }
+ ],
+ "ratio_running_sneakers_2019": 0.23,
+ "ratio_running_sneakers_2026": 1.0,
+ "crossover_month": "2024-11-01",
+ "catalog_running_daily": {
+  "k": 97,
+  "n": 255,
+  "share": 0.38,
+  "ci": [
+   0.323,
+   0.441
+  ]
+ },
+ "catalog_by_brand": [
+  {
+   "brand": "910 Nineten",
+   "sum": 27,
+   "count": 111,
+   "share": 0.243,
+   "ci_low": 0.173,
+   "ci_high": 0.331
+  },
+  {
+   "brand": "Ardiles",
+   "sum": 28,
+   "count": 33,
+   "share": 0.848,
+   "ci_low": 0.691,
+   "ci_high": 0.933
+  },
+  {
+   "brand": "Reebok",
+   "sum": 42,
+   "count": 111,
+   "share": 0.378,
+   "ci_low": 0.294,
+   "ci_high": 0.471
+  }
+ ],
+ "reviews_context": [
+  {
+   "context": "kerja / berdiri lama",
+   "share": 0.376,
+   "ci_low": 0.288,
+   "ci_high": 0.474,
+   "n": 38
+  },
+  {
+   "context": "jalan / harian / kasual",
+   "share": 0.574,
+   "ci_low": 0.477,
+   "ci_high": 0.666,
+   "n": 58
+  },
+  {
+   "context": "lari",
+   "share": 0.495,
+   "ci_low": 0.4,
+   "ci_high": 0.591,
+   "n": 50
+  },
+  {
+   "context": "gym / latihan",
+   "share": 0.129,
+   "ci_low": 0.077,
+   "ci_high": 0.208,
+   "n": 13
+  },
+  {
+   "context": "daily_use",
+   "share": 0.752,
+   "ci_low": 0.66,
+   "ci_high": 0.826,
+   "n": 76
+  },
+  {
+   "context": "sport_use",
+   "share": 0.545,
+   "ci_low": 0.448,
+   "ci_high": 0.638,
+   "n": 55
+  }
+ ],
+ "reviews_n_context": 101,
+ "reviews_dual_use": 0.297,
+ "reviews_only_daily": 0.455,
+ "reviews_only_sport": 0.248,
+ "mcnemar_p": 0.01699,
+ "related_rising": [
+  {
+   "query": "sepatu ortuseight",
+   "value": 314850
+  },
+  {
+   "query": "ortuseight",
+   "value": 303400
+  },
+  {
+   "query": "sepatu lari carbon",
+   "value": 140150
+  },
+  {
+   "query": "rekomendasi sepatu lari pria",
+   "value": 55050
+  },
+  {
+   "query": "sepatu lari carbon plate",
+   "value": 52650
+  },
+  {
+   "query": "sepatu lari terbaik 2023",
+   "value": 23750
+  },
+  {
+   "query": "sepatu lari nineten",
+   "value": 1700
+  },
+  {
+   "query": "sepatu lari lokal",
+   "value": 650
+  },
+  {
+   "query": "hoka sepatu lari",
+   "value": 650
+  },
+  {
+   "query": "toko sepatu lari terdekat",
+   "value": 600
+  }
+ ]
+}

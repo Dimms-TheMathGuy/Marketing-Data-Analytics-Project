@@ -1,0 +1,12 @@
+kolom,sumber_kalibrasi
+"demografi (age, gender, city, occupation, education)","BPS Sakernas Ags 2025 (formal 42,2%), sebaran kota besar; persona = asumsi"
+"income_monthly, ses_class","Lognormal per persona, pengali kota; SES = ambang pendapatan individu (asumsi: A≥10jt, B 6-10, C1 4-6, C2 2,5-4, D<2,5)"
+"hours_in_shoes, commute_mode, daily_steps, runs_per_week",Asumsi berbasis persona; dominasi motor sesuai pola transportasi kota ID
+use_* (kerja/olahraga/hangout),"Ulasan sepatu running (n=101 yang menyebut konteks): 75% pemakaian harian, 55% olahraga, 30% keduanya"
+"last_price, brand_last","Katalog resmi 2026: median Ardiles 490rb, 910 630rb, Reebok 799rb, adidas 1,5jt, Nike 2,45jt; Top Brand Index 2026 sepatu olahraga: adidas 35,6; Nike 12,2; Ardiles 12,0; Reebok 6,8; Airwalk 5,8"
+imp_* / perf_*,"Kurious-KIC Feb 2023 (n=399): nyaman 81,7% > desain 68,4% > harga 63,9% > awet 57,1%; Jakpat 2024: ukuran 66%"
+pain_*,"Google Trends ID 2019-2026 (rata-rata indeks): kaki bau 41 > kaki berkeringat 30 > sepatu bau 22 >> sepatu panas 5,5 > jamur 4"
+A_/I_/O_ (AIO),"Asumsi per persona; O_bangga_produk_lokal mengacu Jakpat 2025: 95% pilih produk lokal, alasan utama harga lebih murah (72%)"
+vw_* (Van Westendorp),"Harga referensi ≈ 9% pendapatan bulanan (dibatasi 280rb-1,6jt) dengan rasio tipikal PSM"
+wtp_*,"Asumsi premium fitur, diskalakan √pendapatan dan pain point"
+purchase_intent,"Model logit-like dari pemakaian harian, pain point, sikap lokal vs global"

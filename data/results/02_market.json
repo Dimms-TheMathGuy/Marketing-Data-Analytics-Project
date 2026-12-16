@@ -1,0 +1,557 @@
+{
+ "market": [
+  {
+   "metric": "Pasar athletic footwear global (rentang laporan sindikasi)",
+   "scope": "global",
+   "year": 2025,
+   "value": "130-150",
+   "unit": "miliar USD",
+   "cagr_pct": "4-6",
+   "cagr_period": "2025-2035",
+   "source": "Ringkasan GMI/Emergen/Fortune BI/IMARC",
+   "url": "https://www.gminsights.com/industry-analysis/athletic-footwear-market"
+  },
+  {
+   "metric": "Pasar sneakers global",
+   "scope": "global",
+   "year": 2025,
+   "value": "91",
+   "unit": "miliar USD",
+   "cagr_pct": NaN,
+   "cagr_period": NaN,
+   "source": "Statista",
+   "url": "https://www.statista.com/study/74717/sneakers-market-data-and-analysis/"
+  },
+  {
+   "metric": "Pasar footwear global",
+   "scope": "global",
+   "year": 2026,
+   "value": "704",
+   "unit": "miliar USD",
+   "cagr_pct": "4.37",
+   "cagr_period": "2026-2031",
+   "source": "Statista Market Forecast",
+   "url": "https://www.statista.com/outlook/cmo/footwear/worldwide/"
+  },
+  {
+   "metric": "Pasar sneakers Indonesia (proyeksi)",
+   "scope": "Indonesia",
+   "year": 2025,
+   "value": "588.62",
+   "unit": "juta USD",
+   "cagr_pct": "5.82",
+   "cagr_period": "2025-2030",
+   "source": "Statista via Fortune IDN",
+   "url": "https://www.fortuneidn.com/business/menilik-strategi-sneakers-lokal-mengusik-dominasi-nike-dan-adidas-00-4vfn9-qytvm4"
+  },
+  {
+   "metric": "Ekspor alas kaki Indonesia",
+   "scope": "Indonesia",
+   "year": 2025,
+   "value": "7.98",
+   "unit": "miliar USD",
+   "cagr_pct": "9.54",
+   "cagr_period": "2024-2025 (yoy)",
+   "source": "Aprisindo via Kontan",
+   "url": "https://industri.kontan.co.id/news/aprisindo-ri-produsen-alas-kaki-terbesar-ketiga-dunia-eks"
+  },
+  {
+   "metric": "Volume ekspor alas kaki Indonesia",
+   "scope": "Indonesia",
+   "year": 2025,
+   "value": "601",
+   "unit": "juta pasang",
+   "cagr_pct": NaN,
+   "cagr_period": NaN,
+   "source": "Aprisindo via Kontan",
+   "url": "https://industri.kontan.co.id/news/aprisindo-ri-produsen-alas-kaki-terbesar-ketiga-dunia-eks"
+  },
+  {
+   "metric": "Impor alas kaki Indonesia (Jan-Sep)",
+   "scope": "Indonesia",
+   "year": 2025,
+   "value": "1.75",
+   "unit": "miliar USD",
+   "cagr_pct": "10.75",
+   "cagr_period": "yoy",
+   "source": "Kemenperin via Kontan",
+   "url": "https://industri.kontan.co.id/news/pengusaha-industri-alas-kaki-soroti-tarif-as-lonjakan-impor-dan-akses-permodalan"
+  },
+  {
+   "metric": "Rata-rata belanja sepatu per kapita perkotaan",
+   "scope": "Indonesia",
+   "year": 2024,
+   "value": "45000",
+   "unit": "Rp/bulan",
+   "cagr_pct": NaN,
+   "cagr_period": NaN,
+   "source": "BPS via Fortune IDN",
+   "url": "https://www.fortuneidn.com/news/pasar-alas-kaki-ri-berpotensi-rp290-triliun"
+  },
+  {
+   "metric": "Penduduk bekerja",
+   "scope": "Indonesia",
+   "year": 2025,
+   "value": "146.54",
+   "unit": "juta orang",
+   "cagr_pct": NaN,
+   "cagr_period": NaN,
+   "source": "BPS Sakernas Agustus 2025",
+   "url": "https://www.bps.go.id/"
+  },
+  {
+   "metric": "Pekerja formal (share)",
+   "scope": "Indonesia",
+   "year": 2025,
+   "value": "42.2",
+   "unit": "persen",
+   "cagr_pct": NaN,
+   "cagr_period": NaN,
+   "source": "BPS Sakernas Agustus 2025",
+   "url": "https://www.bps.go.id/"
+  },
+  {
+   "metric": "Pendapatan Nike (FY2026)",
+   "scope": "global",
+   "year": 2026,
+   "value": "46.4",
+   "unit": "miliar USD",
+   "cagr_pct": "0",
+   "cagr_period": "yoy",
+   "source": "NIKE Inc. press release",
+   "url": "https://about.nike.com/en-GB/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results"
+  },
+  {
+   "metric": "Pendapatan adidas (2025)",
+   "scope": "global",
+   "year": 2025,
+   "value": "24.81",
+   "unit": "miliar EUR",
+   "cagr_pct": "5",
+   "cagr_period": "yoy (13% currency-neutral)",
+   "source": "adidas AG Annual Report 2025",
+   "url": "https://report.adidas-group.com/2025/en/"
+  }
+ ],
+ "projection": [
+  {
+   "year": 2025,
+   "sneakers_id_musd": 588.62,
+   "sneakers_id_triliun_rp": 9.71
+  },
+  {
+   "year": 2026,
+   "sneakers_id_musd": 622.88,
+   "sneakers_id_triliun_rp": 10.28
+  },
+  {
+   "year": 2027,
+   "sneakers_id_musd": 659.13,
+   "sneakers_id_triliun_rp": 10.88
+  },
+  {
+   "year": 2028,
+   "sneakers_id_musd": 697.49,
+   "sneakers_id_triliun_rp": 11.51
+  },
+  {
+   "year": 2029,
+   "sneakers_id_musd": 738.08,
+   "sneakers_id_triliun_rp": 12.18
+  },
+  {
+   "year": 2030,
+   "sneakers_id_musd": 781.04,
+   "sneakers_id_triliun_rp": 12.89
+  }
+ ],
+ "usd_idr": 16500,
+ "bottom_up_triliun": {
+  "0.25": 22.27,
+  "0.3": 26.73,
+  "0.35": 31.18
+ },
+ "footwear_urban_triliun": 89.09,
+ "category_yearly": [
+  {
+   "year": 2019,
+   "sepatu lari": 7.1,
+   "sepatu running": 12.0,
+   "sneakers": 84.8,
+   "sepatu kerja": 10.9,
+   "sepatu olahraga": 18.5,
+   "running": 19.1
+  },
+  {
+   "year": 2020,
+   "sepatu lari": 6.8,
+   "sepatu running": 8.8,
+   "sneakers": 60.8,
+   "sepatu kerja": 10.2,
+   "sepatu olahraga": 15.0,
+   "running": 15.7
+  },
+  {
+   "year": 2021,
+   "sepatu lari": 6.6,
+   "sepatu running": 7.5,
+   "sneakers": 56.1,
+   "sepatu kerja": 10.5,
+   "sepatu olahraga": 12.3,
+   "running": 14.1
+  },
+  {
+   "year": 2022,
+   "sepatu lari": 7.2,
+   "sepatu running": 8.9,
+   "sneakers": 59.6,
+   "sepatu kerja": 11.1,
+   "sepatu olahraga": 13.8,
+   "running": 16.1
+  },
+  {
+   "year": 2023,
+   "sepatu lari": 11.2,
+   "sepatu running": 13.0,
+   "sneakers": 46.1,
+   "sepatu kerja": 8.7,
+   "sepatu olahraga": 12.8,
+   "running": 24.2
+  },
+  {
+   "year": 2024,
+   "sepatu lari": 13.8,
+   "sepatu running": 17.3,
+   "sneakers": 35.3,
+   "sepatu kerja": 6.8,
+   "sepatu olahraga": 10.0,
+   "running": 31.2
+  },
+  {
+   "year": 2025,
+   "sepatu lari": 18.2,
+   "sepatu running": 22.4,
+   "sneakers": 32.1,
+   "sepatu kerja": 6.8,
+   "sepatu olahraga": 9.8,
+   "running": 40.7
+  },
+  {
+   "year": 2026,
+   "sepatu lari": 20.5,
+   "sepatu running": 19.5,
+   "sneakers": 39.9,
+   "sepatu kerja": 7.9,
+   "sepatu olahraga": 10.1,
+   "running": 40.0
+  }
+ ],
+ "category_cagr_2022_2025": {
+  "sepatu lari": 36.6,
+  "sepatu running": 36.0,
+  "sneakers": -18.6,
+  "sepatu kerja": -14.9,
+  "sepatu olahraga": -10.8,
+  "running": 36.2
+ },
+ "slopes": [
+  {
+   "index": "running",
+   "slope_per_tahun": 6.825,
+   "p": 0.0,
+   "R2": 0.71
+  },
+  {
+   "index": "sneakers",
+   "slope_per_tahun": -5.593,
+   "p": 0.0,
+   "R2": 0.338
+  },
+  {
+   "index": "sepatu kerja",
+   "slope_per_tahun": -0.79,
+   "p": 0.0,
+   "R2": 0.342
+  },
+  {
+   "index": "sepatu olahraga",
+   "slope_per_tahun": -0.886,
+   "p": 0.0,
+   "R2": 0.215
+  }
+ ],
+ "seasonality": [
+  {
+   "index": "sneakers",
+   "efek_lebaran_poin": 6.035,
+   "p_lebaran": 0.169,
+   "efek_lebaran_pct": 11.615,
+   "efek_des_poin": 7.37,
+   "p_des": 0.009
+  },
+  {
+   "index": "running",
+   "efek_lebaran_poin": -8.326,
+   "p_lebaran": 0.0,
+   "efek_lebaran_pct": -33.348,
+   "efek_des_poin": 0.2,
+   "p_des": 0.877
+  },
+  {
+   "index": "sepatu olahraga",
+   "efek_lebaran_poin": -4.472,
+   "p_lebaran": 0.0,
+   "efek_lebaran_pct": -34.939,
+   "efek_des_poin": -0.982,
+   "p_des": 0.072
+  },
+  {
+   "index": "sepatu kerja",
+   "efek_lebaran_poin": -1.701,
+   "p_lebaran": 0.0,
+   "efek_lebaran_pct": -18.664,
+   "efek_des_poin": 0.015,
+   "p_des": 0.981
+  }
+ ],
+ "brand_compare": [
+  {
+   "year": 2019,
+   "SoS_adidas": 50.7,
+   "SoS_nike": 40.2,
+   "SoS_ardiles": 5.4,
+   "SoS_ortuseight": 3.1,
+   "SoS_910": 0.6,
+   "TBI_adidas": NaN,
+   "TBI_Nike": NaN,
+   "TBI_Ardiles": NaN
+  },
+  {
+   "year": 2020,
+   "SoS_adidas": 43.2,
+   "SoS_nike": 45.0,
+   "SoS_ardiles": 4.0,
+   "SoS_ortuseight": 7.0,
+   "SoS_910": 0.9,
+   "TBI_adidas": NaN,
+   "TBI_Nike": NaN,
+   "TBI_Ardiles": NaN
+  },
+  {
+   "year": 2021,
+   "SoS_adidas": 36.3,
+   "SoS_nike": 48.1,
+   "SoS_ardiles": 3.2,
+   "SoS_ortuseight": 11.3,
+   "SoS_910": 1.0,
+   "TBI_adidas": NaN,
+   "TBI_Nike": NaN,
+   "TBI_Ardiles": NaN
+  },
+  {
+   "year": 2022,
+   "SoS_adidas": 32.5,
+   "SoS_nike": 52.3,
+   "SoS_ardiles": 2.6,
+   "SoS_ortuseight": 11.7,
+   "SoS_910": 0.9,
+   "TBI_adidas": 34.8,
+   "TBI_Nike": 21.6,
+   "TBI_Ardiles": 8.7
+  },
+  {
+   "year": 2023,
+   "SoS_adidas": 32.8,
+   "SoS_nike": 52.5,
+   "SoS_ardiles": 2.3,
+   "SoS_ortuseight": 10.6,
+   "SoS_910": 1.8,
+   "TBI_adidas": 34.9,
+   "TBI_Nike": 19.8,
+   "TBI_Ardiles": 7.9
+  },
+  {
+   "year": 2024,
+   "SoS_adidas": 39.5,
+   "SoS_nike": 45.7,
+   "SoS_ardiles": 2.0,
+   "SoS_ortuseight": 10.2,
+   "SoS_910": 2.7,
+   "TBI_adidas": 35.1,
+   "TBI_Nike": 18.6,
+   "TBI_Ardiles": 9.6
+  },
+  {
+   "year": 2025,
+   "SoS_adidas": 43.9,
+   "SoS_nike": 42.0,
+   "SoS_ardiles": 2.1,
+   "SoS_ortuseight": 9.3,
+   "SoS_910": 2.7,
+   "TBI_adidas": 30.5,
+   "TBI_Nike": 19.0,
+   "TBI_Ardiles": 8.2
+  },
+  {
+   "year": 2026,
+   "SoS_adidas": 48.2,
+   "SoS_nike": 38.2,
+   "SoS_ardiles": 2.1,
+   "SoS_ortuseight": 8.0,
+   "SoS_910": 3.5,
+   "TBI_adidas": 35.6,
+   "TBI_Nike": 12.2,
+   "TBI_Ardiles": 12.0
+  }
+ ],
+ "r_sos_tbi_nike": 0.837,
+ "local_sos": {
+  "2019": 9.1,
+  "2020": 11.8,
+  "2021": 15.6,
+  "2022": 15.1,
+  "2023": 14.6,
+  "2024": 14.9,
+  "2025": 14.1,
+  "2026": 13.6
+ },
+ "feature_yearly": [
+  {
+   "year": 2019,
+   "sepatu adem": 0.0,
+   "sepatu ringan": 35.6,
+   "sepatu empuk": 11.6,
+   "sepatu awet": 32.8,
+   "sepatu nyaman": 39.6
+  },
+  {
+   "year": 2020,
+   "sepatu adem": 0.3,
+   "sepatu ringan": 36.2,
+   "sepatu empuk": 9.0,
+   "sepatu awet": 26.2,
+   "sepatu nyaman": 32.9
+  },
+  {
+   "year": 2021,
+   "sepatu adem": 0.5,
+   "sepatu ringan": 35.6,
+   "sepatu empuk": 9.2,
+   "sepatu awet": 21.6,
+   "sepatu nyaman": 29.2
+  },
+  {
+   "year": 2022,
+   "sepatu adem": 0.5,
+   "sepatu ringan": 37.7,
+   "sepatu empuk": 14.5,
+   "sepatu awet": 31.8,
+   "sepatu nyaman": 31.5
+  },
+  {
+   "year": 2023,
+   "sepatu adem": 0.0,
+   "sepatu ringan": 34.7,
+   "sepatu empuk": 15.1,
+   "sepatu awet": 32.0,
+   "sepatu nyaman": 29.7
+  },
+  {
+   "year": 2024,
+   "sepatu adem": 0.0,
+   "sepatu ringan": 28.1,
+   "sepatu empuk": 15.9,
+   "sepatu awet": 24.0,
+   "sepatu nyaman": 30.9
+  },
+  {
+   "year": 2025,
+   "sepatu adem": 0.0,
+   "sepatu ringan": 37.1,
+   "sepatu empuk": 20.6,
+   "sepatu awet": 32.2,
+   "sepatu nyaman": 40.6
+  },
+  {
+   "year": 2026,
+   "sepatu adem": 0.0,
+   "sepatu ringan": 50.4,
+   "sepatu empuk": 27.6,
+   "sepatu awet": 55.3,
+   "sepatu nyaman": 64.8
+  }
+ ],
+ "feature_growth_2023_2026": {
+  "sepatu adem": NaN,
+  "sepatu ringan": 45.0,
+  "sepatu empuk": 83.0,
+  "sepatu awet": 73.0,
+  "sepatu nyaman": 118.0
+ },
+ "complaint_yearly": [
+  {
+   "year": 2019,
+   "sepatu bau": 36.9,
+   "kaki bau": 60.9,
+   "kaki berkeringat": 34.2,
+   "sepatu jamur": 4.2,
+   "sepatu panas": 4.9
+  },
+  {
+   "year": 2020,
+   "sepatu bau": 18.0,
+   "kaki bau": 36.3,
+   "kaki berkeringat": 31.1,
+   "sepatu jamur": 4.7,
+   "sepatu panas": 6.3
+  },
+  {
+   "year": 2021,
+   "sepatu bau": 15.5,
+   "kaki bau": 34.0,
+   "kaki berkeringat": 35.1,
+   "sepatu jamur": 4.7,
+   "sepatu panas": 6.5
+  },
+  {
+   "year": 2022,
+   "sepatu bau": 25.4,
+   "kaki bau": 43.3,
+   "kaki berkeringat": 31.6,
+   "sepatu jamur": 4.9,
+   "sepatu panas": 6.5
+  },
+  {
+   "year": 2023,
+   "sepatu bau": 26.0,
+   "kaki bau": 49.1,
+   "kaki berkeringat": 38.3,
+   "sepatu jamur": 4.1,
+   "sepatu panas": 5.4
+  },
+  {
+   "year": 2024,
+   "sepatu bau": 17.8,
+   "kaki bau": 34.4,
+   "kaki berkeringat": 23.8,
+   "sepatu jamur": 3.1,
+   "sepatu panas": 4.2
+  },
+  {
+   "year": 2025,
+   "sepatu bau": 16.7,
+   "kaki bau": 32.4,
+   "kaki berkeringat": 19.8,
+   "sepatu jamur": 3.6,
+   "sepatu panas": 4.7
+  },
+  {
+   "year": 2026,
+   "sepatu bau": 20.5,
+   "kaki bau": 40.2,
+   "kaki berkeringat": 25.4,
+   "sepatu jamur": 3.4,
+   "sepatu panas": 5.9
+  }
+ ]
+}
