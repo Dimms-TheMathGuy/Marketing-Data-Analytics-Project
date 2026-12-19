@@ -1,0 +1,61 @@
+{
+  "segmen_target": "komuter_kantoran",
+  "van_westendorp_komuter": {
+    "PMC": 550000,
+    "PME": 775000,
+    "OPP": 580000,
+    "IDP": 700000
+  },
+  "van_westendorp_semua": {
+    "PMC": 380000,
+    "PME": 530000,
+    "OPP": 475000,
+    "IDP": 450000
+  },
+  "harga_rekomendasi_rp": 700000,
+  "lini_harga": {
+    "unggulan": 700000,
+    "catatan": "lini masuk Rp499–599rb (konstruksi lebih sederhana) sebagai opsi ekspansi; diuji terpisah"
+  },
+  "premi_hedonik_pct": {
+    "C(brand)[T.Ardiles]": -36.1,
+    "C(brand)[T.Reebok]": 25.3,
+    "upper_mesh": -9.8,
+    "breathable": -4.6,
+    "lightweight": 7.6,
+    "cushioning": 8.0,
+    "foam_premium": 72.3,
+    "durable_outsole": 5.4
+  },
+  "hedonic_r2": 0.32,
+  "wtp_median_komuter_rp": {
+    "Insole anti-bau": 87500,
+    "Mesh breathable": 80000,
+    "Foam premium": 112500,
+    "Desain rapi kantor": 117500,
+    "Tahan air": 70000,
+    "Plat karbon": 50000
+  },
+  "lift_penjualan_ardiles": {
+    "upper_mesh": 0.59,
+    "breathable": 0.99,
+    "lightweight": 1.04,
+    "cushioning": 1.04,
+    "foam_premium": 1.23,
+    "durable_outsole": 0.48
+  },
+  "keputusan": "material-driven: spesifikasi ventilasi + anti-bau jadi patokan; harga = biaya + premi, dicek masuk rentang VW",
+  "spesifikasi": [
+    "engineered mesh terbuka (toe box + dorsum)",
+    "strobel/footbed berlubang + ventilasi samping di atas garis cipratan",
+    "insole spacer lepas-pasang + perlakuan anti-bau",
+    "lining tipis cepat kering",
+    "outsole karet dengan angka uji abrasi dipublikasikan",
+    "bukan membran waterproof, bukan gel/PCM"
+  ],
+  "keterbatasan": [
+    "regresi hedonik hanya pada listing berfitur asli (n=397), premi adalah asosiasi bukan sebab-akibat",
+    "WTP dan VW dari survei semi-sintetis; wajib diuji ulang dengan survei riil",
+    "jumlah terjual hanya tersedia untuk Ardiles"
+  ]
+}

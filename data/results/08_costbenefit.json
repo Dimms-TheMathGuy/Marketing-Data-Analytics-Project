@@ -1,0 +1,65 @@
+{
+  "harga_jual_rp": 700000,
+  "bom_per_komponen_rp": {
+    "Upper engineered mesh berventilasi": 45000,
+    "Midsole EVA + strobel berlubang": 40000,
+    "Outsole karet tahan abrasi": 30000,
+    "Insole spacer anti-bau (lepas-pasang)": 25000,
+    "Lining tipis + tali + aksesori": 15000,
+    "Lem & bahan kimia": 15000,
+    "Tenaga kerja perakitan": 35000,
+    "Kemasan": 15000,
+    "Overhead pabrik": 25000
+  },
+  "cogs_rp": 245000,
+  "biaya_variabel": {
+    "komisi_marketplace_pct": 8,
+    "subsidi_ongkir_rp": 15000,
+    "cadangan_garansi_pct": 1
+  },
+  "kontribusi_per_pasang_rp": 377000,
+  "margin_kontribusi_pct": 53.9,
+  "rasio_harga_cogs": 2.86,
+  "biaya_tetap_proyek_rp": {
+    "Cetakan & last (1 lebar)": 50000000,
+    "Uji lab & sertifikasi (abrasi, lem, ventilasi)": 20000000,
+    "Desain & branding awal": 40000000,
+    "Legal, PT, merek DJKI": 10000000
+  },
+  "total_biaya_tetap_rp": 120000000,
+  "opex_bulanan_rp": 15000000,
+  "modal_awal_rp": 242500000,
+  "breakeven": {
+    "biaya_tetap_pasang": 318,
+    "opex_bulanan_pasang": 40,
+    "dengan_marketing_20pct_pasang_bln": 63
+  },
+  "skenario_tahun1": {
+    "Pesimis": {
+      "pasang_bulan": 150,
+      "laba_operasi_bulan_rp": 20550000,
+      "laba_tahun1_rp": 126600000,
+      "roi_tahun1_pct": 52
+    },
+    "Dasar": {
+      "pasang_bulan": 400,
+      "laba_operasi_bulan_rp": 79800000,
+      "laba_tahun1_rp": 837600000,
+      "roi_tahun1_pct": 345
+    },
+    "Optimis": {
+      "pasang_bulan": 800,
+      "laba_operasi_bulan_rp": 174600000,
+      "laba_tahun1_rp": 1975200000,
+      "roi_tahun1_pct": 815
+    }
+  },
+  "sensitivitas_laba_bulanan_rp": {
+    "Dasar": 79800000,
+    "COGS +20%": 60200000,
+    "Harga -10%": 59920000,
+    "Komisi 12%": 68600000,
+    "Volume -25%": 56100000
+  },
+  "status": "ILUSTRATIF — BOM, komisi, volume, marketing adalah asumsi; validasi wajib: penawaran OEM, tarif resmi marketplace, uji lab"
+}

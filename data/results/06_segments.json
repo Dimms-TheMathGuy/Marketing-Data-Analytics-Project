@@ -1,0 +1,213 @@
+{
+  "ukuran_segmen": {
+    "Hemat": 193,
+    "Premium": 104,
+    "Volume": 103
+  },
+  "share_segmen": {
+    "Hemat": 0.482,
+    "Premium": 0.26,
+    "Volume": 0.258
+  },
+  "jarak_median_centroid_z": 0.73,
+  "chisq_persona_x_arketipe": {
+    "chi2": 7.5,
+    "p": 0.023
+  },
+  "pain_per_arketipe": {
+    "Volume": {
+      "kaki_berkeringat": 0.485,
+      "sepatu_bau": 0.398,
+      "pegal_setelah_seharian": 0.417,
+      "sol_cepat_aus": 0.33,
+      "basah_kena_hujan": 0.447,
+      "ukuran_tidak_pas_online": 0.233,
+      "terlalu_sporty_untuk_kantor": 0.175,
+      "sepatu_panas": 0.165
+    },
+    "Premium": {
+      "kaki_berkeringat": 0.538,
+      "sepatu_bau": 0.385,
+      "pegal_setelah_seharian": 0.317,
+      "sol_cepat_aus": 0.327,
+      "basah_kena_hujan": 0.385,
+      "ukuran_tidak_pas_online": 0.212,
+      "terlalu_sporty_untuk_kantor": 0.24,
+      "sepatu_panas": 0.058
+    },
+    "Hemat": {
+      "kaki_berkeringat": 0.477,
+      "sepatu_bau": 0.461,
+      "pegal_setelah_seharian": 0.472,
+      "sol_cepat_aus": 0.492,
+      "basah_kena_hujan": 0.487,
+      "ukuran_tidak_pas_online": 0.259,
+      "terlalu_sporty_untuk_kantor": 0.176,
+      "sepatu_panas": 0.166
+    },
+    "p": {
+      "kaki_berkeringat": 0.582,
+      "sepatu_bau": 0.362,
+      "pegal_setelah_seharian": 0.037,
+      "sol_cepat_aus": 0.004,
+      "basah_kena_hujan": 0.238,
+      "ukuran_tidak_pas_online": 0.646,
+      "terlalu_sporty_untuk_kantor": 0.354,
+      "sepatu_panas": 0.023
+    }
+  },
+  "gap_ipa_per_arketipe": {
+    "Volume": {
+      "nyaman_empuk": 0.85,
+      "ukuran_pas": 0.68,
+      "desain_bisa_ke_kantor": 0.26,
+      "harga_terjangkau": 0.71,
+      "awet_sol_kuat": 0.9,
+      "sirkulasi_udara_adem": 1.0,
+      "anti_bau": 1.37,
+      "ringan": 0.17,
+      "grip_anti_selip": 0.21,
+      "cepat_kering_mudah_cuci": 0.67
+    },
+    "Premium": {
+      "nyaman_empuk": 0.61,
+      "ukuran_pas": 0.24,
+      "desain_bisa_ke_kantor": 0.17,
+      "harga_terjangkau": 0.33,
+      "awet_sol_kuat": 0.31,
+      "sirkulasi_udara_adem": 0.79,
+      "anti_bau": 1.04,
+      "ringan": 0.12,
+      "grip_anti_selip": -0.05,
+      "cepat_kering_mudah_cuci": 0.32
+    },
+    "Hemat": {
+      "nyaman_empuk": 0.92,
+      "ukuran_pas": 0.67,
+      "desain_bisa_ke_kantor": 0.19,
+      "harga_terjangkau": 1.01,
+      "awet_sol_kuat": 0.93,
+      "sirkulasi_udara_adem": 1.15,
+      "anti_bau": 1.48,
+      "ringan": 0.38,
+      "grip_anti_selip": 0.23,
+      "cepat_kering_mudah_cuci": 0.94
+    },
+    "rata2": {
+      "nyaman_empuk": 0.79,
+      "ukuran_pas": 0.53,
+      "desain_bisa_ke_kantor": 0.21,
+      "harga_terjangkau": 0.68,
+      "awet_sol_kuat": 0.71,
+      "sirkulasi_udara_adem": 0.98,
+      "anti_bau": 1.3,
+      "ringan": 0.22,
+      "grip_anti_selip": 0.13,
+      "cepat_kering_mudah_cuci": 0.64
+    }
+  },
+  "vw_per_arketipe": {
+    "vw_murah": {
+      "Hemat": 250000.0,
+      "Premium": 787500.0,
+      "Volume": 350000.0
+    },
+    "vw_mahal": {
+      "Hemat": 425000.0,
+      "Premium": 1375000.0,
+      "Volume": 575000.0
+    },
+    "wtp_antibau": {
+      "Hemat": 65000.0,
+      "Premium": 100000.0,
+      "Volume": 55000.0
+    },
+    "wtp_mesh": {
+      "Hemat": 55000.0,
+      "Premium": 87500.0,
+      "Volume": 55000.0
+    },
+    "minat": {
+      "Hemat": 3.565,
+      "Premium": 3.442,
+      "Volume": 3.32
+    },
+    "minat_45": {
+      "Hemat": 0.518,
+      "Premium": 0.5,
+      "Volume": 0.476
+    }
+  },
+  "kartu_persona": {
+    "Volume": {
+      "n": 103,
+      "share": 0.258,
+      "persona_dominan": "mahasiswa_firstjobber",
+      "umur_median": 26.0,
+      "pendapatan_median_rp": 4850000.0,
+      "ses_terbanyak": "C2",
+      "jam_pakai_sepatu": 9.4,
+      "kanal_terbanyak": "Marketplace",
+      "keluhan_teratas": [
+        "kaki_berkeringat",
+        "basah_kena_hujan",
+        "pegal_setelah_seharian"
+      ],
+      "harga_terakhir_median_rp": 600000.0,
+      "pasang_per_tahun_median": 3.0,
+      "belanja_tahunan_median_rp": 2100000.0,
+      "vw_rentang_rp": [
+        350000.0,
+        575000.0
+      ],
+      "minat_beli_rata2": 3.32
+    },
+    "Premium": {
+      "n": 104,
+      "share": 0.26,
+      "persona_dominan": "komuter_kantoran",
+      "umur_median": 28.0,
+      "pendapatan_median_rp": 10625000.0,
+      "ses_terbanyak": "A",
+      "jam_pakai_sepatu": 9.3,
+      "kanal_terbanyak": "Marketplace",
+      "keluhan_teratas": [
+        "kaki_berkeringat",
+        "sepatu_bau",
+        "basah_kena_hujan"
+      ],
+      "harga_terakhir_median_rp": 1425000.0,
+      "pasang_per_tahun_median": 2.0,
+      "belanja_tahunan_median_rp": 2850000.0,
+      "vw_rentang_rp": [
+        787500.0,
+        1375000.0
+      ],
+      "minat_beli_rata2": 3.44
+    },
+    "Hemat": {
+      "n": 193,
+      "share": 0.482,
+      "persona_dominan": "pekerja_lapangan_hemat",
+      "umur_median": 27.0,
+      "pendapatan_median_rp": 3600000.0,
+      "ses_terbanyak": "C2",
+      "jam_pakai_sepatu": 10.1,
+      "kanal_terbanyak": "Marketplace",
+      "keluhan_teratas": [
+        "sol_cepat_aus",
+        "basah_kena_hujan",
+        "kaki_berkeringat"
+      ],
+      "harga_terakhir_median_rp": 425000.0,
+      "pasang_per_tahun_median": 1.0,
+      "belanja_tahunan_median_rp": 550000.0,
+      "vw_rentang_rp": [
+        250000.0,
+        425000.0
+      ],
+      "minat_beli_rata2": 3.56
+    }
+  },
+  "catatan_metodologis": "Pemetaan di ruang z-score (bukan nilai absolut USD/IDR); arketipe = label perilaku beli, bukan klaster alami (struktur lemah, lihat notebook 05)."
+}
