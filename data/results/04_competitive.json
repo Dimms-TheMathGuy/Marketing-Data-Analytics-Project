@@ -1,0 +1,39 @@
+{
+  "median_harga_brand": {
+    "Ardiles": 489800.0,
+    "910 Nineten": 629900.0,
+    "Reebok": 799000.0,
+    "adidas": 1500000.0,
+    "Nike": 2449000.0
+  },
+  "listing_per_tier": {
+    "<300rb": 15,
+    "300-500rb": 91,
+    "500-750rb": 194,
+    "750rb-1jt": 138,
+    "1-1,5jt": 64,
+    "1,5-2jt": 73,
+    "2-3jt": 155,
+    ">3jt": 39
+  },
+  "listing_500rb_1jt": 332,
+  "vw_komuter_kantoran_median": {
+    "cheap": 525000.0,
+    "expensive": 912500.0
+  },
+  "anti_odor_listing": 0,
+  "water_resistant_listing": 1,
+  "indeks_fitur_brand": {
+    "910 Nineten": 0.445,
+    "Ardiles": 0.495,
+    "Nike": 0.493,
+    "Reebok": 0.133,
+    "adidas": 0.552
+  },
+  "kanal_survei_share": {
+    "Marketplace": 0.53,
+    "Toko fisik/mal": 0.2225,
+    "Official store online": 0.1825,
+    "Outlet/diskon": 0.065
+  }
+}

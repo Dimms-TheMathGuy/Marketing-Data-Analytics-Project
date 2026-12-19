@@ -1,0 +1,241 @@
+{
+  "n_survei": 400,
+  "n_ulasan": 200,
+  "n_katalog": 769,
+  "pain": [
+    {
+      "keluhan": "Kaki berkeringat/gerah",
+      "k": 198,
+      "proporsi": 0.495,
+      "ci95_lo": 0.4463,
+      "ci95_hi": 0.5438
+    },
+    {
+      "keluhan": "Basah kena hujan",
+      "k": 180,
+      "proporsi": 0.45,
+      "ci95_lo": 0.402,
+      "ci95_hi": 0.499
+    },
+    {
+      "keluhan": "Sepatu bau",
+      "k": 170,
+      "proporsi": 0.425,
+      "ci95_lo": 0.3775,
+      "ci95_hi": 0.4739
+    },
+    {
+      "keluhan": "Pegal setelah seharian",
+      "k": 167,
+      "proporsi": 0.4175,
+      "ci95_lo": 0.3702,
+      "ci95_hi": 0.4664
+    },
+    {
+      "keluhan": "Sol cepat aus",
+      "k": 163,
+      "proporsi": 0.4075,
+      "ci95_lo": 0.3604,
+      "ci95_hi": 0.4563
+    },
+    {
+      "keluhan": "Ukuran tak pas (beli online)",
+      "k": 96,
+      "proporsi": 0.24,
+      "ci95_lo": 0.2007,
+      "ci95_hi": 0.2842
+    },
+    {
+      "keluhan": "Terlalu sporty untuk kantor",
+      "k": 77,
+      "proporsi": 0.1925,
+      "ci95_lo": 0.1569,
+      "ci95_hi": 0.234
+    },
+    {
+      "keluhan": "Sepatu terasa panas",
+      "k": 55,
+      "proporsi": 0.1375,
+      "ci95_lo": 0.1072,
+      "ci95_hi": 0.1747
+    }
+  ],
+  "termal_any_share": 0.7475,
+  "ipa": [
+    {
+      "atribut": "anti_bau",
+      "importance": 4.0025,
+      "performance": 2.6675,
+      "gap": 1.335,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "sirkulasi_udara_adem",
+      "importance": 3.9575,
+      "performance": 2.9425,
+      "gap": 1.015,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "nyaman_empuk",
+      "importance": 4.51,
+      "performance": 3.69,
+      "gap": 0.82,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "awet_sol_kuat",
+      "importance": 4.055,
+      "performance": 3.295,
+      "gap": 0.76,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "harga_terjangkau",
+      "importance": 4.125,
+      "performance": 3.37,
+      "gap": 0.755,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "cepat_kering_mudah_cuci",
+      "importance": 3.5425,
+      "performance": 2.835,
+      "gap": 0.7075,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "ukuran_pas",
+      "importance": 4.3625,
+      "performance": 3.8,
+      "gap": 0.5625,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "ringan",
+      "importance": 3.82,
+      "performance": 3.5625,
+      "gap": 0.2575,
+      "p_wilcoxon": 0.0
+    },
+    {
+      "atribut": "desain_bisa_ke_kantor",
+      "importance": 3.7875,
+      "performance": 3.585,
+      "gap": 0.2025,
+      "p_wilcoxon": 0.0003
+    },
+    {
+      "atribut": "grip_anti_selip",
+      "importance": 3.595,
+      "performance": 3.44,
+      "gap": 0.155,
+      "p_wilcoxon": 0.0041
+    }
+  ],
+  "aspek_ulasan": [
+    {
+      "aspek": "bau",
+      "disebut": 0,
+      "share": 0.0,
+      "rating_bila_disebut": NaN,
+      "rating_lainnya": 4.745
+    },
+    {
+      "aspek": "panas/sirkulasi",
+      "disebut": 16,
+      "share": 0.08,
+      "rating_bila_disebut": 4.625,
+      "rating_lainnya": 4.7554
+    },
+    {
+      "aspek": "berat",
+      "disebut": 17,
+      "share": 0.085,
+      "rating_bila_disebut": 4.5882,
+      "rating_lainnya": 4.7596
+    },
+    {
+      "aspek": "harga",
+      "disebut": 26,
+      "share": 0.13,
+      "rating_bila_disebut": 4.5769,
+      "rating_lainnya": 4.7701
+    },
+    {
+      "aspek": "keawetan",
+      "disebut": 30,
+      "share": 0.15,
+      "rating_bila_disebut": 4.6667,
+      "rating_lainnya": 4.7588
+    },
+    {
+      "aspek": "ukuran/fit",
+      "disebut": 66,
+      "share": 0.33,
+      "rating_bila_disebut": 4.6061,
+      "rating_lainnya": 4.8134
+    },
+    {
+      "aspek": "desain",
+      "disebut": 69,
+      "share": 0.345,
+      "rating_bila_disebut": 4.7391,
+      "rating_lainnya": 4.7481
+    },
+    {
+      "aspek": "kenyamanan",
+      "disebut": 126,
+      "share": 0.63,
+      "rating_bila_disebut": 4.8095,
+      "rating_lainnya": 4.6351
+    }
+  ],
+  "fitur_katalog": {
+    "anti_odor_produk": 0,
+    "water_resistant_produk": 1,
+    "n_deskripsi_asli": 397
+  },
+  "unmet_needs": [
+    {
+      "kebutuhan": "Anti-bau / kontrol odor",
+      "pain_survei_D4": "42%",
+      "gap_ipa": 1.34,
+      "p_ipa": "<0,001",
+      "bukti_lain": "0 dari 769 listing menawarkan anti-odor",
+      "status": "TERVALIDASI KUAT"
+    },
+    {
+      "kebutuhan": "Sirkulasi udara / kaki tidak gerah",
+      "pain_survei_D4": "50% (+14% panas)",
+      "gap_ipa": 1.02,
+      "p_ipa": "<0,001",
+      "bukti_lain": "breathable umum di brand murah → gap ada pada performa nyata, bukan klaim",
+      "status": "TERVALIDASI KUAT"
+    },
+    {
+      "kebutuhan": "Nyaman empuk dipakai seharian",
+      "pain_survei_D4": "42%",
+      "gap_ipa": 0.82,
+      "p_ipa": "<0,001",
+      "bukti_lain": "aspek paling sering dibicarakan di ulasan asli (63%); responden memakai sepatu 9.5 jam/hari",
+      "status": "TERVALIDASI KUAT"
+    },
+    {
+      "kebutuhan": "Sol awet / tidak cepat aus",
+      "pain_survei_D4": "41%",
+      "gap_ipa": 0.76,
+      "p_ipa": "<0,001",
+      "bukti_lain": "keawetan dibicarakan 15% ulasan asli",
+      "status": "TERVALIDASI"
+    },
+    {
+      "kebutuhan": "Desain cukup netral untuk kantor",
+      "pain_survei_D4": "19%",
+      "gap_ipa": 0.2,
+      "p_ipa": "<0,001",
+      "bukti_lain": "gap IPA terkecil kedua — pasar sudah cukup puas",
+      "status": "LEMAH — bukan unmet need utama"
+    }
+  ]
+}
